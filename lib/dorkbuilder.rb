@@ -7,3 +7,4 @@ module Dorkbuilder
 end
 
 require_relative "dorkbuilder/profiles"
+require_relative "dorkbuilder/builder"
