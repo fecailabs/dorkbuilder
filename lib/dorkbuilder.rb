@@ -5,3 +5,5 @@ module Dorkbuilder
   class UsageError < Error; end
   class UnknownProfileError < Error; end
 end
+
+require_relative "dorkbuilder/profiles"
