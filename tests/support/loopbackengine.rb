@@ -20,6 +20,10 @@ module Dorkbuilder
       @mutex.synchronize { @requests.last }
     end
 
+    def query_strings
+      @mutex.synchronize { @requests.dup }
+    end
+
     def request_count
       @mutex.synchronize { @requests.length }
     end
