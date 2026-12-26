@@ -9,3 +9,4 @@ end
 require_relative "dorkbuilder/profiles"
 require_relative "dorkbuilder/builder"
 require_relative "dorkbuilder/parser"
+require_relative "dorkbuilder/engine"
