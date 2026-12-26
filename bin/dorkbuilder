@@ -1,0 +1,4 @@
+#!/usr/bin/env ruby
+require_relative "../lib/dorkbuilder"
+
+exit(Dorkbuilder::Cli.run(ARGV))

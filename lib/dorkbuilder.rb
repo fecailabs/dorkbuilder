@@ -1,0 +1,7 @@
+require_relative "dorkbuilder/version"
+
+module Dorkbuilder
+  class Error < StandardError; end
+  class UsageError < Error; end
+  class UnknownProfileError < Error; end
+end
